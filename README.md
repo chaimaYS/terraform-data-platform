@@ -74,3 +74,4 @@ terraform apply
 - Terraform >= 1.5
 - Azure CLI authenticated (`az login`)
 - Appropriate Azure subscription permissions
+# v1.0
