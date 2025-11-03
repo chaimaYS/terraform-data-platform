@@ -75,3 +75,4 @@ terraform apply
 - Azure CLI authenticated (`az login`)
 - Appropriate Azure subscription permissions
 # v1.0
+# Updated
