@@ -76,3 +76,4 @@ terraform apply
 - Appropriate Azure subscription permissions
 # v1.0
 # Updated
+# Prod ready
