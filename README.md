@@ -77,3 +77,4 @@ terraform apply
 # v1.0
 # Updated
 # Prod ready
+# Monitoring
