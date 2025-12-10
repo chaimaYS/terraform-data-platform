@@ -50,3 +50,4 @@ resource "databricks_sql_endpoint" "warehouse" {
 
   depends_on = [azurerm_databricks_workspace.main]
 }
+# UC metastore
