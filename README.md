@@ -78,3 +78,4 @@ terraform apply
 # Updated
 # Prod ready
 # Monitoring
+# Unity Catalog
