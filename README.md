@@ -79,3 +79,4 @@ terraform apply
 # Prod ready
 # Monitoring
 # Unity Catalog
+# Staging
