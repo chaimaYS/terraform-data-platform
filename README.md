@@ -80,3 +80,4 @@ terraform apply
 # Monitoring
 # Unity Catalog
 # Staging
+# CICD
