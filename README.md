@@ -81,3 +81,4 @@ terraform apply
 # Unity Catalog
 # Staging
 # CICD
+# Tagging
