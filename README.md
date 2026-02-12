@@ -74,11 +74,9 @@ terraform apply
 - Terraform >= 1.5
 - Azure CLI authenticated (`az login`)
 - Appropriate Azure subscription permissions
-# v1.0
-# Updated
-# Prod ready
-# Monitoring
-# Unity Catalog
-# Staging
-# CICD
-# Tagging
+
+## Author
+
+**Chaima Yedes** — Data & AI Architect
+- [LinkedIn](https://www.linkedin.com/in/chaima-yedes/)
+- yedeschaima5@gmail.com
